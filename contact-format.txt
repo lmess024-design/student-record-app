@@ -1,0 +1,7 @@
+Student Contact Field Format
+
+Each student record can include a contact number.
+Example:
+101, Ayesha Khan, Software Engineering, 03001234567
+
+The contact field stores the student's phone number.
